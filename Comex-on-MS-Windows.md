@@ -1,1 +1,37 @@
-# Comex on MS Windows
+## Build on MS Windows
+
+cloning from git repo: https://github.com/armando-basile/comex-project.git
+
+
+### Dependencies to install
+* Log4net (download from http://logging.apache.org/log4net/)
+* Microsoft .Net 4.0 or higher
+
+for **GTK** gui (comex-gtk) also
+* GTK# for .Net (download from http://download.xamarin.com/GTKforWindows/Windows/gtk-sharp-2.12.26.msi)
+
+
+### Build
+```
+c:\..> cd comex-project/build-win
+c:\..>  build-win-comex.bat [Debug|Release] (to build command line ui)
+c:\..>  build-win-comex-gtk.bat [Debug|Release] (to build GTK gui)
+```
+
+### Output folders
+* for comex: comex-project/comex/bin/*[Debug|Release]*/
+* for comex-gtk: comex-project/comex-gtk/bin/*[Debug|Release]*/
+* for comex-qt: comex-project/comex-qt/bin/*[Debug|Release]*/
+
+
+### Run commands
+* for comex
+```
+c:\..> cd comex-project/comex/bin/[Debug|Release]/
+c:\..> comex.exe [--log-console]
+```
+* for comex-gtk 
+```
+c:\..> cd comex-project/comex-gtk/bin/[Debug|Release]/
+c:\..> comex-gtk.exe [--log-console]
+```

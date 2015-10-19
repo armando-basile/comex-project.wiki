@@ -20,7 +20,7 @@ for **Qt** gui (comex-qt) also
 ### Build commands
 ```
 $ cd comex-project/build-linux
-$ bash ./build-lnx-comex.sh [Debug|Release] (to build command line user interface)
+$ bash ./build-lnx-comex.sh [Debug|Release] (to build command line ui)
 $ bash ./build-lnx-comex-gtk.sh [Debug|Release] (to build GTK gui)
 $ bash ./build-lnx-comex-qt.sh [Debug|Release] (to build Qt gui)
 ```
@@ -31,3 +31,19 @@ $ bash ./build-lnx-comex-qt.sh [Debug|Release] (to build Qt gui)
 * for comex-qt: comex-project/comex-qt/bin/*[Debug|Release]*/
 
 
+### Run commands
+* for comex
+```
+$ cd comex-project/comex/bin/[Debug|Release]/
+$ mono --debug comex.exe [--log-console]
+```
+* for comex-gtk 
+```
+$ cd comex-project/comex-gtk/bin/[Debug|Release]/
+$ mono --debug comex-gtk.exe [--log-console]
+```
+* for comex-qt
+```
+$ cd comex-project/comex-qt/bin/[Debug|Release]/
+$ mono --debug comex-qt.exe [--log-console]
+```

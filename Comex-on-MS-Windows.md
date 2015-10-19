@@ -4,7 +4,7 @@ cloning from git repo: https://github.com/armando-basile/comex-project.git
 
 
 ### Dependencies to install
-* Log4net (download from http://logging.apache.org/log4net/)
+* Log4net dll (download from http://logging.apache.org/log4net/) copy to windows\system32 folder
 * Microsoft .Net 4.0 or higher
 
 for **GTK** gui (comex-gtk) also

@@ -14,8 +14,8 @@ for **GTK** gui (comex-gtk) also
 ### Build
 ```
 c:\..> cd comex-project/build-win
-c:\..>  build-win-comex.bat [Debug|Release] (to build command line ui)
-c:\..>  build-win-comex-gtk.bat [Debug|Release] (to build GTK gui)
+c:\..> build-win-comex.bat [Debug|Release] (to build command line ui)
+c:\..> build-win-comex-gtk.bat [Debug|Release] (to build GTK gui)
 ```
 
 ### Output folders

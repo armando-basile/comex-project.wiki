@@ -4,7 +4,7 @@ cloning from git repo: https://github.com/armando-basile/comex-project.git
 
 
 ### Dependencies to install
-* Log4net dll (download from http://logging.apache.org/log4net/) copy to windows\system32 folder
+* Log4net dll (download from http://logging.apache.org/log4net/) to copy into each project output folder (comex-project/comex-base|comex|comex-gtk/bin/*[Debug|Release]*/)
 * Microsoft .Net 4.0 or higher
 
 for **GTK** gui (comex-gtk) also
@@ -12,6 +12,7 @@ for **GTK** gui (comex-gtk) also
 
 
 ### Build
+Make sure that MSBuild folder (C:\Windows\Microsoft.NET\Framework\4.0.30319) is in your PATH environment variable ? check it and add if missing
 ```
 c:\..> cd comex-project/build-win
 c:\..> build-win-comex.bat [Debug|Release] (to build command line ui)

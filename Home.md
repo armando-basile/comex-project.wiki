@@ -41,6 +41,6 @@ Opening .comex file you can see content in command file area as follow
 
 ![https://github.com/armando-basile/comex-project/blob/wiki/gtk_6.png](https://github.com/armando-basile/comex-project/blob/wiki/gtk_6.png)
 
-can find an example of comex file here: [gsm.comex](http://comex-project.googlecode.com/svn/trunk/resources/gsm.comex). To send immediately a command you need to select row and press _**F6**_ key function, instead if you want only copy command from row to command filed, you need to select row and press _**F5**_ key function or double click with mouse
+can find an example of comex file here: [gsm.comex](https://github.com/armando-basile/comex-project/blob/master/resources/gsm.comex). To send immediately a command you need to select row and press _**F6**_ key function, instead if you want only copy command from row to command filed, you need to select row and press _**F5**_ key function or double click with mouse
 
 

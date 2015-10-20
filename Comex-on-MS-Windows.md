@@ -15,14 +15,16 @@ for **GTK** gui (comex-gtk) also
 Make sure that MSBuild folder (C:\Windows\Microsoft.NET\Framework\4.0.30319) is in your PATH environment variable ? check it and add if missing
 ```
 c:\..> cd comex-project/build-win
+c:\..> build-win-comex-base.bat [Debug|Release] (to build base component)
 c:\..> build-win-comex.bat [Debug|Release] (to build command line ui)
 c:\..> build-win-comex-gtk.bat [Debug|Release] (to build GTK gui)
 ```
 
 ### Output folders
+* for comex-base: comex-project/comex-base/bin/*[Debug|Release]*/
 * for comex: comex-project/comex/bin/*[Debug|Release]*/
 * for comex-gtk: comex-project/comex-gtk/bin/*[Debug|Release]*/
-* for comex-qt: comex-project/comex-qt/bin/*[Debug|Release]*/
+
 
 
 ### Run commands

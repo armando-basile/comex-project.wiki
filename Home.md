@@ -1,4 +1,12 @@
-# Using Comex #
+## PC/SC Standard Readers ##
+
+* for list of standard pcsc readers on **ms windows** can find official list on [this page](http://www.pcscworkgroup.com/compatibleproducts/cardreaders.php) on PC/SC Workgroup website
+
+* for list of standard pcsc readers on **linux** can find official list on [this page](https://pcsclite.alioth.debian.org/ccid/supported.html) on Pcsclite project website
+
+---
+
+## Using Comex ##
 
 Here you can see simple steps to use Comex
 

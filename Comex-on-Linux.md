@@ -1,4 +1,17 @@
-## Build on Linux
+### Binaries
+* **Mageia Linux**: using one of Mageia package manager tools<br/>
+```# urpmi <package name> (comex-base or comex or comex-gtk or comex-qt)```<br/>
+```# mcc (Mageia Control Center > Software Manager > Install Remove Software)```<br/>
+
+* **OpenMandriva Linux**: work in progress<br/>
+
+* **Fedora Linux**: work in progress<br/>
+
+* **Ubuntu / Debian Linux**: get deb packages from [armando-basile ppa](https://launchpad.net/~armando-basile) on launchpad.org<br/>
+
+---
+
+### Build on Linux
 
 cloning from git repo:
 ```

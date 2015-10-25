@@ -1,4 +1,9 @@
-## Build on MS Windows
+### Binaries
+* Can get zip binaries package from [Releases](https://github.com/armando-basile/comex-project/releases)<br/>
+
+---
+
+### Build on MS Windows
 
 cloning from git repo: https://github.com/armando-basile/comex-project.git
 

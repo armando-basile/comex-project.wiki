@@ -5,7 +5,7 @@
 
 * **OpenMandriva Linux**: work in progress<br/>
 
-* **Fedora Linux**: work in progress<br/>
+* **Fedora Linux**: get rpm packages from [ppa on opensuse build service](http://download.opensuse.org/repositories/home:/hmandevteam:/fedora/)<br/>
 
 * **Ubuntu / Debian Linux**: get deb packages from [armando-basile ppa](https://launchpad.net/~armando-basile) on launchpad.org<br/>
 
